@@ -94336,5 +94336,32 @@
     "HRBP": "Gabrielle Humbert",
     "Date extraction": "2026-12-12T09:10:26.018Z",
     "Nom fichier source": "Boehringer_2026-12-11_11-31-39_PIXID____Commande___Boehringer_Ingelheim_3301___Sa_1a26591f110c6ae4.html"
+  },
+  {
+    "Num?ro de commande": "001335",
+    "Code agence": "U72-U72",
+    "Statut": "N2 - Niveau 2 (4B +)",
+    "Classification": "05B - 275",
+    "HRBP": "Claudia Puskas",
+    "Date extraction": "2026-12-12T10:10:24.623Z",
+    "Nom fichier source": "Boehringer_2026-12-11_10-53-35_PIXID____Commande___Boehringer_Ingelheim_3301___To_1a264d4070466ca4.html"
+  },
+  {
+    "Num?ro de commande": "001336",
+    "Code agence": "LTB-LTB",
+    "Statut": "N1 - Niveau 1 (2A / 4A)",
+    "Classification": "02B - 170 Equipe",
+    "HRBP": "Isabelle Ducluzeaud",
+    "Date extraction": "2026-12-12T10:10:25.621Z",
+    "Nom fichier source": "Boehringer_2026-12-11_11-25-57_PIXID____Commande___Boehringer_Ingelheim_3301___To_1a2655f4615cfa53.html"
+  },
+  {
+    "Num?ro de commande": "001200",
+    "Code agence": "LV2-LV2",
+    "Statut": "N2 - Niveau 2 (4B +)",
+    "Classification": "07A - 400",
+    "HRBP": "Gabrielle Humbert",
+    "Date extraction": "2026-12-12T10:10:26.543Z",
+    "Nom fichier source": "Boehringer_2026-12-11_11-31-39_PIXID____Commande___Boehringer_Ingelheim_3301___Sa_1a26591f110c6ae4.html"
   }
 ]
