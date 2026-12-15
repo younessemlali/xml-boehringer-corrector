@@ -94516,5 +94516,23 @@
     "HRBP": "Houria Gherras",
     "Date extraction": "2026-12-15T18:10:25.024Z",
     "Nom fichier source": "Boehringer_2026-12-15_11-57-29_PIXID____Commande___Boehringer_Ingelheim_3301___Le_1a27a107cef9ba61.html"
+  },
+  {
+    "Num?ro de commande": "001205",
+    "Code agence": "U72-U72",
+    "Statut": "N2 - Niveau 2 (4B +)",
+    "Classification": "04B - 225",
+    "HRBP": "C?line Combaret",
+    "Date extraction": "2026-12-15T19:10:24.299Z",
+    "Nom fichier source": "Boehringer_2026-12-15_11-46-04_PIXID____Commande___Boehringer_Ingelheim_3301___Sa_1a2795628e090367.html"
+  },
+  {
+    "Num?ro de commande": "000413",
+    "Code agence": "LV2-LV2",
+    "Statut": "N1 - Niveau 1 (2A / 4A)",
+    "Classification": "02B - 170 Equipe",
+    "HRBP": "Houria Gherras",
+    "Date extraction": "2026-12-15T19:10:25.088Z",
+    "Nom fichier source": "Boehringer_2026-12-15_11-57-29_PIXID____Commande___Boehringer_Ingelheim_3301___Le_1a27a107cef9ba61.html"
   }
 ]
