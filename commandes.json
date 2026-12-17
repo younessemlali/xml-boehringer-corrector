@@ -95038,5 +95038,23 @@
     "HRBP": "Isabelle Ducluzeaud",
     "Date extraction": "2026-12-17T19:10:25.672Z",
     "Nom fichier source": "Boehringer_2026-12-17_12-00-59_PIXID____Commande___Boehringer_Ingelheim_3301___To_1a283cef4bf59d09.html"
+  },
+  {
+    "Num?ro de commande": "001213",
+    "Code agence": "LV2-LV2",
+    "Statut": "N1 - Niveau 1 (2A / 4A)",
+    "Classification": "03B - 195 Equipe",
+    "HRBP": "C?line Combaret",
+    "Date extraction": "2026-12-17T20:10:24.367Z",
+    "Nom fichier source": "Boehringer_2026-12-17_08-49-27_PIXID____Commande___Boehringer_Ingelheim_3301___Sa_1a28327b8e58c586.html"
+  },
+  {
+    "Num?ro de commande": "001354",
+    "Code agence": "U72-U72",
+    "Statut": "N2 - Niveau 2 (4B +)",
+    "Classification": "07A - 400",
+    "HRBP": "Isabelle Ducluzeaud",
+    "Date extraction": "2026-12-17T20:10:25.149Z",
+    "Nom fichier source": "Boehringer_2026-12-17_12-00-59_PIXID____Commande___Boehringer_Ingelheim_3301___To_1a283cef4bf59d09.html"
   }
 ]
